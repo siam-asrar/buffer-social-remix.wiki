@@ -1,4 +1,4 @@
-`**`__**![alt](url)**__`**``<html>
+<html>
 <main>
             <div class="flex space-x-1 bg-gray-100 dark:bg-gray-700 p-1 rounded-xl mb-8">
                 <button class="tab-button flex-1 px-6 py-3 text-sm font-medium rounded-lg transition-all duration-200 active" data-tab="resources" onclick="switchTab('resources')">
@@ -850,4 +850,3 @@
             </div>
         </main>
 </html>
-`
