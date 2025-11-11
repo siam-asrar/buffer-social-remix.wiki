@@ -1,3 +1,4 @@
+```html
 <html>
 <main>
             <div class="flex space-x-1 bg-gray-100 dark:bg-gray-700 p-1 rounded-xl mb-8">
@@ -850,3 +851,4 @@
             </div>
         </main>
 </html>
+```
